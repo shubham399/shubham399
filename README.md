@@ -156,11 +156,11 @@ src="https://img.shields.io/twitter/follow/shubhkumar01?logo=twitter&style=for-t
   <!--START_SECTION:waka-->
 
 ```txt
-Unknown           16 hrs 37 mins        ████████████████████▒░░░░   81.56 %
-Kotlin            1 hrs 25 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.98 %
-Markdown          1 hrs 25 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.98 %
-Typescript        0 hrs 13 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.03 %
-Gitconfig         0 hrs 7 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.60 %
+Unknown                    19 hrs 27 mins        ████████████████████▓░░░░   82.56 %
+Markdown                   1 hrs 26 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.09 %
+Kotlin                     1 hrs 25 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.04 %
+Typescript                 0 hrs 22 mins         ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.55 %
+Gitconfig                  0 hrs 7 mins          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 %
 ```
 
 <!--END_SECTION:waka-->

@@ -156,11 +156,11 @@ src="https://img.shields.io/twitter/follow/shubhkumar01?logo=twitter&style=for-t
   <!--START_SECTION:waka-->
 
 ```txt
-Typescript                 6 hrs 41 mins         █████████████▒░░░░░░░░░░░   53.45 %
-Markdown                   2 hrs 12 mins         ████▒░░░░░░░░░░░░░░░░░░░░   17.62 %
-Bash                       1 hrs 21 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.76 %
-Javascript                 0 hrs 36 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   04.86 %
-Text                       0 hrs 26 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   03.47 %
+Typescript   6 hrs 48 mins         ████████████████▒░░░░░░░░   64.83 %
+Markdown     1 hrs 37 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.51 %
+TSX          0 hrs 37 mins         █▒░░░░░░░░░░░░░░░░░░░░░░░   05.94 %
+Javascript   0 hrs 25 mins         █░░░░░░░░░░░░░░░░░░░░░░░░   04.01 %
+Unknown      0 hrs 18 mins         ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.80 %
 ```
 
 <!--END_SECTION:waka-->
